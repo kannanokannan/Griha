@@ -1,7 +1,7 @@
 """
 EgressGate — graduated risk enforcement.
 LOW=auto, MEDIUM=notify+30s cancel, HIGH=explicit approval.
-HARDCODED: Locks/alarms always HIGH RISK. EU AI Act compliance.
+HARDCODED: Locks/alarms always HIGH RISK (safety-critical; a human approves). Not a compliance claim.
 """
 import asyncio, logging
 from enum import Enum
